@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-mEoPLERomEn3OOCDKBhLemcA4u/zqOMIQCqBE+1tlOk=' 'sha256-6L0bfIPWmWmVo9xXJgi1KoGMkGoSmPkiYd/o1dcUFjo='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none';"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artykuły | MR. ARTEMY FIT</title><meta name="description" content="Trening, odżywianie i dostosowanie ćwiczeń do różnych problemów zdrowotnych.">
+<style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url("../../fonts/montserrat-cyrillic-ext.woff2") format('woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url("../../fonts/montserrat-cyrillic.woff2") format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url("../../fonts/montserrat-latin-ext.woff2") format('woff2');unicode-range:U+0100-017F,U+0304,U+0308,U+0329}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url("../../fonts/montserrat-latin.woff2") format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Bebas Neue';font-style:normal;font-weight:400;font-display:swap;src:url("../../fonts/bebas-latin-ext.woff2") format('woff2');unicode-range:U+0100-017F,U+0304,U+0308,U+0329}
+@font-face{font-family:'Bebas Neue';font-style:normal;font-weight:400;font-display:swap;src:url("../../fonts/bebas-latin.woff2") format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400 600;font-display:swap;src:url("../../fonts/playfair-cyrillic-normal.woff2") format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400 600;font-display:swap;src:url("../../fonts/playfair-latin-ext-normal.woff2") format('woff2');unicode-range:U+0100-017F,U+0304,U+0308,U+0329}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400 600;font-display:swap;src:url("../../fonts/playfair-latin-normal.woff2") format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 600;font-display:swap;src:url("../../fonts/playfair-cyrillic-italic.woff2") format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 600;font-display:swap;src:url("../../fonts/playfair-latin-ext-italic.woff2") format('woff2');unicode-range:U+0100-017F,U+0304,U+0308,U+0329}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 600;font-display:swap;src:url("../../fonts/playfair-latin-italic.woff2") format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+body{margin:0;background:#f7f2ea;font-family:Montserrat,system-ui,sans-serif}.blog-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:1rem clamp(15px,2.4vw,48px);border-bottom:1px solid #d5c7b5}.blog-top a{color:#4b1322;font-weight:750}.blog-top-tools,.blog-languages{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.blog-languages{gap:4px}.blog-languages a{display:inline-grid;place-items:center;min-width:32px;min-height:32px;padding:0 3px;border:1px solid #d5c7b5;border-radius:4px;font-size:.73rem;text-decoration:none}.blog-languages a[aria-current=page]{background:#4b1322;color:#fffaf0;border-color:#4b1322}.blog-languages a:focus-visible{outline:2px solid #4b1322;outline-offset:2px}.articles-shell{max-width:none;margin:0;padding-inline:clamp(15px,2.4vw,48px)}.article-prose{margin-inline:auto}.articles-shell{--blog-ink:#321e1f;--blog-wine:#481a24;--blog-milk:#fbf6eb;--blog-edge:#cbbcb0;--blog-panel:#fffbf3;box-sizing:border-box;color:var(--blog-ink);background:transparent;padding:clamp(16px,3.8vw,52px);border-radius:0;text-align:left;overflow-wrap:anywhere}
+.articles-shell *{box-sizing:border-box}
+.articles-shell [hidden]{display:none!important}
+.articles-shell a{color:var(--blog-wine);text-underline-offset:.2em}
+.articles-shell h1,.articles-shell h2,.articles-shell h3,.articles-shell h4{color:var(--blog-wine);line-height:1.16;margin:.35em 0 .55em;text-align:left}
+.articles-shell h1,.articles-shell .article-catalog-head h2{font-size:clamp(2rem,4.2vw,3.8rem);letter-spacing:-.025em}
+.articles-shell p{line-height:1.64;margin:.55em 0 1.05em;text-align:left}
+.articles-shell :focus-visible{outline:2px solid var(--blog-wine);outline-offset:3px}
+.articles-shell .article-eyebrow{font-size:.77em;font-weight:750;letter-spacing:.11em;text-transform:uppercase;color:var(--blog-wine);margin:0 0 .65rem}
+.articles-shell .article-catalog-head{max-width:none;border-bottom:1px solid #cebaa2;padding:0 0 1.15rem;margin:0 0 1.3rem;background:none;border-radius:0}
+.articles-shell .article-deck{font-size:clamp(1rem,1.3vw,1.24rem);margin:.35em 0 .6em}
+.articles-shell .article-note{font-size:.875em;line-height:1.6;border-left:3px solid var(--blog-wine);padding:.22rem 0 .22rem .75rem;max-width:72ch;margin:1rem 0 1.25rem}
+.articles-shell .article-search label{display:grid;justify-items:start;gap:12px;font-weight:650;margin-bottom:.3em}
+.articles-shell .article-search-caption{display:block}
+.articles-shell .article-search input{width:min(100%,36rem);min-height:44px;background:var(--blog-panel);color:var(--blog-ink);border:1px solid var(--blog-edge);border-radius:16px;padding:.65rem .8rem;font:inherit}
+.articles-shell .article-topics{margin:.85em 0;display:flex;flex-wrap:wrap;gap:.45em;justify-content:flex-start}
+.articles-shell .article-topics button,.articles-shell [data-reset]{font:inherit;min-height:44px;padding:.3em .85em;border:1px solid var(--blog-wine);border-radius:999px;background:transparent;color:var(--blog-wine);cursor:pointer}
+.articles-shell .article-topics button[aria-pressed=true]{background:var(--blog-wine);color:var(--blog-milk)}
+.articles-shell .article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));align-items:start;gap:clamp(12px,1.6vw,22px)}
+.articles-shell .article-card{background:var(--blog-panel);border:1px solid var(--blog-edge);border-radius:clamp(16px,2vw,26px);padding:clamp(15px,3vw,28px);min-width:0;text-align:left}
+.articles-shell .article-card:has(details[open]){grid-column:1/-1}
+.articles-shell .article-meta{font-size:.8em;color:var(--blog-wine);font-weight:650}
+.articles-shell summary{color:var(--blog-wine);cursor:pointer;min-height:44px;padding:.6em 0;font-weight:650}
+.articles-shell details[open] summary{border-bottom:1px solid var(--blog-edge);margin-bottom:1rem}
+.articles-shell .article-prose,#previewBlog .articles-shell .article-card .article-prose{max-width:none;width:100%;margin:0;line-height:1.72;text-align:left;overflow-wrap:anywhere}
+.articles-shell .article-eyebrow{letter-spacing:.17em;color:#89612c}
+.articles-shell .article-catalog-head :is(h1,h2){font-family:"Playfair Display",Georgia,serif;font-weight:650;font-size:clamp(2.6rem,6.1vw,5.3rem);letter-spacing:-.043em;margin:.1em 0 .24em}
+.articles-shell .article-search input{border-radius:12px}
+.articles-shell .article-card{background:#fffbf4;border-color:#d8cab8;box-shadow:0 8px 20px -20px #411622}
+.articles-shell .article-prose p{line-height:1.72}
+.articles-shell .article-back{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin:0 0 19px;border:1px solid #b88e5f;border-radius:999px;background:#4b1322;color:#fff4e6;text-decoration:none;font-size:.86rem}
+.articles-shell .article-back:hover{background:#641e30}
+@media(max-width:480px){.articles-shell .article-card{padding:16px}.articles-shell .article-catalog-head h2{margin-bottom:.4rem}}
+</style>
+
+<link rel="canonical" href="https://mrartemyfit.com/pl/blog/"><link rel="alternate" hreflang="ru" href="https://mrartemyfit.com/ru/blog/"><link rel="alternate" hreflang="uk" href="https://mrartemyfit.com/uk/blog/"><link rel="alternate" hreflang="pl" href="https://mrartemyfit.com/pl/blog/"><link rel="alternate" hreflang="en" href="https://mrartemyfit.com/en/blog/"></head><body style="margin:0;background:#f7f2ea"><header class="blog-top"><a href="../index.html">MR. ARTEMY FIT</a><div class="blog-top-tools"><a href="../index.html">Strona główna</a><div class="blog-languages"><a href="../../uk/blog/index.html" hreflang="uk" lang="uk" title="Українська" data-pick-locale="uk">UA</a><a href="index.html" hreflang="pl" lang="pl" title="Polski" data-pick-locale="pl" aria-current="page">PL</a><a href="../../ru/blog/index.html" hreflang="ru" lang="ru" title="Русский" data-pick-locale="ru">RU</a><a href="../../en/blog/index.html" hreflang="en" lang="en" title="English" data-pick-locale="en">EN</a></div></div></header><main><section class="articles-shell" data-blog data-count-prefix="Artykuły:" lang="pl">
+<a class="article-back" href="../index.html">← Wróć na stronę</a><header class="article-catalog-head"><p class="article-eyebrow">MR. ARTEMY FIT · Magazyn</p>
+<h1>Artykuły</h1>
+<p class="article-deck">Trening, odżywianie i dostosowanie ćwiczeń do różnych problemów zdrowotnych.</p></header>
+<div data-blog-controls hidden><form class="article-search" data-blog-search-form role="search"><label><span class="article-search-caption">Szukaj w artykułach</span><input type="search" data-search autocomplete="off" placeholder="Na przykład: odcinek lędźwiowy lub sen"></label></form>
+<div class="article-topics" role="group" aria-label="Tematy artykułów"><button type="button" data-topic="" aria-pressed="true">Wszystkie</button><button type="button" data-topic="training" aria-pressed="false">Trening</button><button type="button" data-topic="programming" aria-pressed="false">Planowanie treningu</button><button type="button" data-topic="lifestyle" aria-pressed="false">Życie i siłownia</button><button type="button" data-topic="medical" aria-pressed="false">Zdrowie i trening</button><button type="button" data-topic="nutrition" aria-pressed="false">Odżywianie</button><button type="button" data-topic="habits" aria-pressed="false">Alkohol i palenie</button></div></div>
+<p data-count role="status" aria-atomic="true">Artykuły: 19</p>
+<p data-empty hidden>Nic nie znaleziono. <button data-reset type="button">Wyczyść wyszukiwanie</button></p>
+<div class="article-grid"><article class="article-card" data-entry data-category="training" data-keywords="Trening rozgrzewka serie rozgrzewkowe trening siłowy Pięć minut na bieżni i kilka wymachów ramion wygląda jak rozgrzewka, ale przygotowuje do serii roboczych tylko częściowo. Efekt? Pierwsza seria wypada słabiej, a technika jest gorsza, niż mogłaby być.
+
+Marsz i rozgrzewka ogólna mają sens, ale to tylko część przygotowania. Lekkie cardio podnosi temperaturę ciała i przygotowuje do wysiłku. Nada się dowolna maszyna, ale ten etap nie jest obowiązkowy. Jeśli droga na siłownię zajęła ci 15–30 minut marszu lub więcej, zazwyczaj możesz go pominąć. Następnie rozruszaj stawy: wykonaj kilka prostych ruchów ramionami, barkami, biodrami i nogami, których będziesz potrzebować.
+
+Teraz czas na serie rozgrzewkowe. Pozwalają stopniowo oswoić się z obciążeniem, przygotować do konkretnego ruchu i przećwiczyć technikę w miarę zwiększania ciężaru. Oto schemat.
+
+W pierwszej serii użyj 50–60% ciężaru roboczego i zrób więcej powtórzeń niż w serii roboczej. W ten sposób rozgrzewasz mięśnie, stawy i więzadła.
+
+W drugiej serii użyj 70–80% ciężaru roboczego. Zrób mniej więcej tyle powtórzeń co w serii roboczej lub nieco mniej. Ta seria dopełnia rozgrzewkę mięśni i przygotowuje układ nerwowy.
+
+Trzecia seria to 2–3 powtórzenia z 90–95% ciężaru roboczego. Przydaje się tylko przed ciężkimi ćwiczeniami wielostawowymi, gdy ciężar jest naprawdę duży, i tylko jeśli cię nie męczy. Układ nerwowy zna już obciążenie i w serii roboczej prawdopodobnie zrobisz więcej powtórzeń. Nie potrzebujesz trzeciej serii przy każdym ćwiczeniu. Maksymalnie przewiduję 4 serie rozgrzewkowe na ćwiczenie.
+
+Przykład obliczony na podstawie tych procentów: planujesz 8 powtórzeń z 60 kg. Pierwsza seria to około 30–36 kg na 11–12 powtórzeń, druga około 42–48 kg na 7–8, a trzecia, jeśli jej potrzebujesz, około 54–57 kg na 2–3 powtórzenia. To wartości orientacyjne: zależą od ciebie, ćwiczenia i odstępów między obciążeniami na maszynie. Podstaw swój ciężar roboczy i zapisz te trzy wartości.
+
+Przy drugim ćwiczeniu na tę samą partię, np. prostowaniu nóg po przysiadach, wystarcza zwykle jedna seria na 70–80%, bo mięśnie są już rozgrzane. W ćwiczeniach izolowanych wystarczą pierwsze dwie serie rozgrzewkowe.
+
+Seria robocza zaczyna się wtedy, kiedy możesz już poprawnie wykonać ruch z docelowym ciężarem. Jeśli chcesz dopasować rozgrzewkę do swoich ćwiczeń, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Trening</div><h2 lang="pl"><a href="articles/02-strength-warmup/index.html">Rozgrzewka przed ćwiczeniem siłowym: jak dobrać ciężar i liczbę powtórzeń?</a></h2><p lang="pl">Pięć minut na bieżni i kilka wymachów ramion wygląda jak rozgrzewka, ale przygotowuje do serii roboczych tylko częściowo. Efekt? Pierwsza seria wypada słabiej, a technika jest gorsza, niż mogłaby być.</p><a href="articles/02-strength-warmup/index.html" aria-label="Przeczytaj: Rozgrzewka przed ćwiczeniem siłowym: jak dobrać ciężar i liczbę powtórzeń?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="training" data-keywords="Trening zakres ruchu rozciągnięcie mięśnia hipertrofia Wiele osób skraca ruch, bo może wtedy podnieść więcej, a ciężar robi większe wrażenie. Później zastanawiają się, dlaczego ich mięśnie rosną wolniej niż u osób ćwiczących w pełnym zakresie.
+
+Zacznijmy od pracy mięśnia. W jego włóknach znajdują się m.in. dwa białka: aktyna i miozyna. Miozyna tworzy z aktyną mostki poprzeczne i pociąga ją. Dzięki temu mięsień się kurczy i wytwarza siłę. W trakcie ruchu długość mięśnia się zmienia, a wraz z nią warunki współpracy tych białek. Zależność między długością a siłą nie jest liniowa i wygląda inaczej dla różnych mięśni i ćwiczeń.
+
+Znaczenie ma też napięcie bierne. Podczas rozciągania struktury mięśnia, m.in. białko tytyna i tkanka łączna, stawiają opór jak gumka. Im bardziej je rozciągasz, tym większy opór. W niektórych ćwiczeniach zwiększa to obciążenie mechaniczne włókien właśnie wtedy, gdy mięsień jest wydłużony. Obciążenie mechaniczne zależy nie tylko od ciężaru, ale i od ustawienia stawów, zakresu ruchu oraz tego, jak zmienia się opór podczas ćwiczenia.
+
+W praktyce kontrolowany zakres ruchu pozwala obciążać mięsień przy różnych jego długościach. W wielu ćwiczeniach praca przy większym rozciągnięciu jest szczególnie istotna dla wzrostu. Nie każde ćwiczenie jest jednak najtrudniejsze w dolnej pozycji. To zależy od mięśnia i ruchu.
+
+Jaki zakres wybrać? Pełny, ale odpowiedni dla ciebie i pod kontrolą. Sięgaj do pozycji, w której mięsień jest dobrze rozciągnięty, ale bez bólu i utraty techniki. Nie wymuszaj pozycji, na którą nie pozwala twoja anatomia. Nie musisz czuć mięśnia, żeby rósł, choć jego wyczucie pomaga w nauce techniki.
+
+Mięśnie dwustawowe przebiegają przez dwa stawy. Ich długość zależy od ustawienia obu, dlatego czasem warto dobrać dla nich drugie ćwiczenie.
+
+**Mięsień czworogłowy uda**
+
+Jego głowa prosta przebiega przez biodro i kolano. W przysiadzie i wypychaniu nogami pracują oba stawy, więc długość tej głowy zmienia się inaczej niż przy samym prostowaniu kolana. Przy prostowaniu nóg na maszynie z odchylonym oparciem kąt w biodrze zbliża się do 180°, a głowa prosta pracuje w większym wydłużeniu. Przykład z moich planów, nie reguła anatomiczna: 2 serie robocze przysiadów lub wypychania nogami i 2 serie prostowania nóg.
+
+**Tylna część uda**
+
+Przy uginaniu nóg siedząc biodra są zgięte, dlatego większość głów pracuje w większym wydłużeniu niż podczas uginania leżąc. Pochylenie tułowia do przodu rozciąga je jeszcze mocniej.
+
+**Triceps**
+
+Głowa długa przyczepia się do łopatki, więc jest bardziej rozciągnięta, kiedy unosisz ramię nad głowę. Możesz zatem stosować naprzemiennie prostowanie ramion na wyciągu w dół i prostowanie zza głowy.
+
+Na początek wystarczy jedno proste ćwiczenie na partię, wykonywane w pełnym, kontrolowanym zakresie. Drugie częściej przydaje się osobom wytrenowanym i zawodnikom. To moja uproszczona wskazówka, nie zasada dla wszystkich. Jeśli chcesz dobrać ćwiczenia do swojej budowy i poziomu, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Trening</div><h2 lang="pl"><a href="articles/03-range-of-motion/index.html">Zakres ruchu: dlaczego rozciągnięcie mięśnia ma znaczenie i jak dobierać ćwiczenia?</a></h2><p lang="pl">Wiele osób skraca ruch, bo może wtedy podnieść więcej, a ciężar robi większe wrażenie. Później zastanawiają się, dlaczego ich mięśnie rosną wolniej niż u osób ćwiczących w pełnym zakresie.</p><a href="articles/03-range-of-motion/index.html" aria-label="Przeczytaj: Zakres ruchu: dlaczego rozciągnięcie mięśnia ma znaczenie i jak dobierać ćwiczenia?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="training" data-keywords="Trening zapas powtórzeń RIR RPE upadek mięśniowy Ktoś ci powiedział, że bez upadku mięśnie nie rosną. Każdą serię kończysz na granicy możliwości, a następnego dnia ledwo podnosisz ciężar. Cierpi technika, narasta zmęczenie, a postępy stają w miejscu.
+
+Sam upadek mięśniowy nie jest zły i trening do upadku może działać. Zazwyczaj nie trzeba jednak dochodzić do niego w każdej serii. Mięśnie mogą rosnąć również bez tego. Warto rozróżnić trzy rzeczy. Pełny upadek to moment, w którym nie jesteś już w stanie wykonać kolejnego poprawnego powtórzenia bez bujania ciałem, szarpania czy czyjejś pomocy. Serię blisko upadku kończysz, gdy zostało ci orientacyjnie 1–2 powtórzenia. A seria robocza nie musi być serią do upadku.
+
+Zapas powtórzeń to twoja ocena, ile poprawnych ruchów w pełnym zakresie udałoby ci się jeszcze wykonać. „Jedno w zapasie” oznacza, że jeszcze jedno by weszło, ale z trudem. Na skali odczuwanego wysiłku RPE 10 oznacza upadek, a 8 to dwa powtórzenia w zapasie. To uproszczenie: ocena jest subiektywna, a trafne szacowanie wymaga doświadczenia.
+
+Dlaczego nie ścigać się z upadkiem za każdym razem? Ostatnie powtórzenia dokładają sporo zmęczenia, a dodatkowy bodziec do wzrostu nie rośnie proporcjonalnie. To mój wniosek z praktyki, nie udowodniony mechanizm. Ostatnie powtórzenia do upadku, szczególnie oszukane lub wspomagane, mocno obciążają też układ nerwowy, choć mięsień wykonał już swoją pracę.
+
+Ile zostawić w zapasie na różnych etapach?
+
+**Osoba początkująca**
+
+Nie warto regularnie dochodzić do pełnego upadku. Technika nie jest jeszcze stabilna i brakuje doświadczenia. Celuj w 1–2 powtórzenia w zapasie. Prosta wskazówka: ostatnie powtórzenie wydaje się mniej więcej dwa razy trudniejsze od pierwszego.
+
+**Osoba wytrenowana**
+
+Celuj w około 1 powtórzenie w zapasie. Od czasu do czasu możesz dojść do upadku, ale nie rób z tego reguły.
+
+**Zawodnik**
+
+Może wybiórczo stosować serie do upadku. Nadal nie są jednak konieczne za każdym razem i rozsądniej zostawić 1 powtórzenie.
+
+Liczba serii blisko upadku na daną partię zależy od ćwiczeń, objętości, doświadczenia i regeneracji. Serie z zapasem około 2 powtórzeń pozwalają zwiększyć objętość przy mniejszym zmęczeniu. To praktyczna wskazówka, nie norma dla wszystkich.
+
+Jeśli postępy stanęły, zacznij od analizy całego planu. Później możesz przeplatać okresy treningu bliżej upadku z pracą z zapasem. Przykład: 6 serii tygodniowo do upadku, następnie 8 serii z zapasem 2–3 powtórzeń; zmiana mniej więcej co 3 miesiące. Możesz też przeplatać cięższą, bardziej dynamiczną, ale kontrolowaną pracę z dokładnym ruchem z pauzami. Tak pracowałem z setkami osób, ale nie mam badań bezpośrednio potwierdzających te schematy. Nie zmieniaj wszystkiego naraz. Jeśli chcesz ustalić własny zapas, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Trening</div><h2 lang="pl"><a href="articles/05-reps-in-reserve/index.html">Powtórzenia w zapasie: jak trenować, nie kończąc każdej serii upadkiem mięśniowym?</a></h2><p lang="pl">Ktoś ci powiedział, że bez upadku mięśnie nie rosną. Każdą serię kończysz na granicy możliwości, a następnego dnia ledwo podnosisz ciężar. Cierpi technika, narasta zmęczenie, a postępy stają w miejscu.</p><a href="articles/05-reps-in-reserve/index.html" aria-label="Przeczytaj: Powtórzenia w zapasie: jak trenować, nie kończąc każdej serii upadkiem mięśniowym?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="programming" data-keywords="Planowanie treningu objętość treningowa serie robocze partie mięśniowe Robisz 15–20 serii na partię i zastanawiasz się, dlaczego mięśnie nie rosną szybciej. Albo robisz 4 i nie wiesz, czy to wystarczy. Pytanie jest to samo: ile serii potrzeba, żeby mięsień rósł i zdążył się zregenerować?
+
+Większości osób odpowiada 4–10 serii roboczych na partię w tygodniu. Jeśli serie są dobre jakościowo, prawdopodobnie nie potrzebujesz więcej niż 10. Często sprawdza się środek zakresu, czyli 6–8. To wygodny punkt wyjścia do obserwacji postępów i regeneracji. Nie jest to sztywna norma. Początkujący może robić 8 serii, a zawodowiec 4, albo odwrotnie.
+
+Na jedno ćwiczenie wystarczą 2–3 dobre serie robocze. Jedna to trochę za mało, a czwarta rzadko dorównuje poprzednim. Po kilku ciężkich seriach z rzędu narasta zmęczenie, spada ciężar, trudniej kontrolować ruch i utrzymać jego zakres. Tak wygląda moja praktyka. Mowa o kolejnych seriach jednego ćwiczenia, nie o limicie na cały trening.
+
+Z mojego doświadczenia wynika, że przy pełnym zakresie, kontroli i nienagannej technice wykonanie ośmiu dobrych serii z rzędu jest prawie niemożliwe. Ciężar spadnie, a mięsień zmęczy się przed końcem. Jeśli ci się udaje, prawdopodobnie skracasz ruch.
+
+Jak rozłożyć osiem serii na partię? Pierwsza opcja: zrób kilka serii, przejdź do innej partii i wróć do pierwszej z drugim ćwiczeniem. Na przykład zacznij od najszerszych grzbietu, potem ćwicz klatkę i wróć do najszerszych. W tym czasie mięsień zdąży odpocząć. Druga opcja to podział na dwa treningi po cztery serie.
+
+Objętość licz osobno dla każdego mięśnia. Najszersze grzbietu i czworoboczne to różne mięśnie. Po 10 serii na każde daje już 20 serii na całe plecy. Jeśli próbujesz zmieścić wszystko w jednej sesji, to zbyt dużo dla każdej z tych partii. Nie chodzi o wielkość mięśnia, tylko o jego łączne obciążenie.
+
+Uwzględnij też pracę pośrednią. Biceps pracuje przy przyciąganiu, triceps przy wyciskaniu, więc potrzebują mniej dodatkowych serii. Klatka może potrzebować więcej, bo w planie ma mniej ruchów wyciskania, które ją angażują. Przy niższej intensywności można wykonać więcej serii.
+
+Zakres 4–10 to wskazówka z praktyki, nie sztywna norma fizjologiczna. Cztery serie na trening też nie są granicą.
+
+Jeśli chcesz rozłożyć objętość w swoim planie, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Planowanie treningu</div><h2 lang="pl"><a href="articles/07-training-volume/index.html">Objętość treningowa: jak rozłożyć serie na daną partię mięśni?</a></h2><p lang="pl">Robisz 15–20 serii na partię i zastanawiasz się, dlaczego mięśnie nie rosną szybciej. Albo robisz 4 i nie wiesz, czy to wystarczy. Pytanie jest to samo: ile serii potrzeba, żeby mięsień rósł i zdążył się zregenerować?</p><a href="articles/07-training-volume/index.html" aria-label="Przeczytaj: Objętość treningowa: jak rozłożyć serie na daną partię mięśni?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="programming" data-keywords="Planowanie treningu częstotliwość treningu regeneracja plan treningowy Jedni radzą trenować partię raz w tygodniu, za to bardzo ciężko, żeby ją „wyrzeźbić”. Inni polecają codzienny trening. Łatwo się w tym pogubić i ułożyć plan zbyt rzadki albo przeładowany.
+
+Za optymalne dla większości osób, od początkujących po zawodników, uważam dwa treningi danej partii tygodniowo. Zachowuj odstęp od 2 do 5 dni: nie częściej niż co drugi dzień i nie rzadziej niż co 5 dni. To mój punkt odniesienia; dokładny odstęp zależy od obciążenia i regeneracji.
+
+Dlaczego nie zrobić wszystkiego naraz? Przy jednym treningu w tygodniu mięsień też może rosnąć. Kiedy jednak całą tygodniową objętość upchniesz w jednej sesji, pod koniec jakość serii spada, a później silne zakwasy utrudniają dalszy trening. Dzieląc tę samą pracę na dwie sesje, zaczynasz kolejne serie z mniejszym zmęczeniem i łatwiej robisz postępy.
+
+Popularny mit mówi, że zawodnik powinien trenować partię bardzo ciężko i rzadko, raz na tydzień albo dziesięć dni. Planowanie treningu jest elastyczne. Zawodnik może dobrze rozwijać się także przy częstszych sesjach.
+
+Trzy razy w tygodniu może spróbować trenować zawodnik, który bardzo precyzyjnie dozuje obciążenie. To mój górny pułap, bo częściej nie widzę sensu. Przy częstszych sesjach zmniejszasz liczbę serii na trening, ale lepiej nie schodzić poniżej dwóch. Przykład: pięć serii w trzech sesjach wypada jako 2, 2 i 1. Najwygodniej rozkładać pracę równo, wtedy nie potrzeba skomplikowanej periodyzacji. Nieparzyste liczby trudniej podzielić.
+
+Biceps można trenować częściej niż czworogłowe i tylną część uda, bo większe grupy potrzebują więcej czasu na regenerację. Sama zdolność do regeneracji również podlega treningowi. Wlicz pracę pośrednią i pamiętaj, że bliskość upadku wpływa na objętość, którą możesz rozdzielić.
+
+Raz w tygodniu też działa. Podział na dwie sesje jest po prostu wygodniejszy i dla większości najlepszy, ale nieobowiązkowy. Układ 2+2+1 również nie jest uniwersalny. Jeśli chcesz dopasować częstotliwość do swojej regeneracji, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Planowanie treningu</div><h2 lang="pl"><a href="articles/08-training-frequency/index.html">Jak często trenować poszczególne partie mięśni?</a></h2><p lang="pl">Jedni radzą trenować partię raz w tygodniu, za to bardzo ciężko, żeby ją „wyrzeźbić”. Inni polecają codzienny trening. Łatwo się w tym pogubić i ułożyć plan zbyt rzadki albo przeładowany.</p><a href="articles/08-training-frequency/index.html" aria-label="Przeczytaj: Jak często trenować poszczególne partie mięśni?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="programming" data-keywords="Planowanie treningu split full body góra i dół plan treningowy Kopiujesz rozkład treningów ulubionego twórcy. Po miesiącu okazuje się, że tydzień się nie spina: jedne partie nakładają się na siebie, a na inne brakuje dni.
+
+Podział dobierz do tego, ile razy w tygodniu naprawdę możesz regularnie ćwiczyć siłowo. Moje punkty odniesienia: 2–3 treningi dla początkujących, 3–4 dla wytrenowanych i 4–5 dla zawodników. Sześć czy siedem ciężkich sesji to za dużo. Większości osób trudno się po nich dobrze zregenerować, a nawet zawodnicy zazwyczaj ćwiczą 4–5 razy w tygodniu.
+
+Full Body oznacza trening całego ciała na jednej sesji. Sprawdza się przy 2–3 treningach tygodniowo, zwłaszcza na początek. Czterech treningów całego ciała nie uważam za rozsądny wybór: trudno na każdej sesji obciążyć wszystkie partie, rozdzielić potrzebną objętość i utrzymać jakość pracy. Wygodniej wtedy podzielić ciało na części.
+
+Od trzech treningów w tygodniu częściej stosuję podział na dwie części. Masz trzy proste opcje: góra i dół; ruchy przyciągania i wypychania; przód i tył ciała. W każdym układzie dobrze rozłożone obciążenie działa, więc wybierz ten, który ci się podoba. Sam najczęściej wybieram górę i dół.
+
+Początkująca osoba przy trzech treningach może ćwiczyć całe ciało, wybrać wariant mieszany (jeden trening całego ciała i dwa z podziałem) lub ćwiczyć naprzemiennie górę i dół. W ostatnim układzie partia wraca mniej więcej raz na 5 dni. Zawodnik również może spróbować Full Body, choć trzy sesje mogą mu nie wystarczyć do budowania formy.
+
+Podział na 3–4 części jest trudniejszy do ułożenia. Żeby wracać do każdej partii przynajmniej raz na 5 dni, trzeba zrobić w ciągu tych pięciu dni 3–4 treningi. To szybko męczy i wiele osób wraca do góry i dołu. Taki podział również może jednak działać.
+
+Poza najczęściej wybieraną górą i dołem lubię układ klatka i ramiona, plecy i barki, nogi (trzy sesje w pięć dni), a także Full Body, przyciąganie i wypychanie oraz przód i tył ciała.
+
+Jeśli chcesz ułożyć plan pod konkretne dni, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Planowanie treningu</div><h2 lang="pl"><a href="articles/09-workout-split/index.html">Jak podzielić trening na 2, 3 lub 4 dni w tygodniu?</a></h2><p lang="pl">Kopiujesz rozkład treningów ulubionego twórcy. Po miesiącu okazuje się, że tydzień się nie spina: jedne partie nakładają się na siebie, a na inne brakuje dni.</p><a href="articles/09-workout-split/index.html" aria-label="Przeczytaj: Jak podzielić trening na 2, 3 lub 4 dni w tygodniu?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="programming" data-keywords="Planowanie treningu dobór ćwiczeń mięśnie dwustawowe trening na maszynach Bywają plany z pięcioma ćwiczeniami na klatkę. Łatwo się nimi zmęczyć, a postępy i tak mogą stać w miejscu. Ile więc ćwiczeń potrzebujesz, żeby mięsień dostał to, czego potrzebuje?
+
+Najczęściej wystarczą jedno lub dwa. Cztery na każdy mięsień to zwykle więcej, niż potrzeba. Nie oznacza to, że większa liczba szkodzi: jeśli zależy ci na urozmaiceniu, możesz robić trzy czy cztery. Przy mięśniach z jedną główną funkcją, np. piersiowych, drugie ćwiczenie samo w sobie nie da wyraźnie lepszego wzrostu przy tej samej objętości i intensywności. Każde trzeba też zapisywać i śledzić w nim postępy.
+
+Jedno ćwiczenie wystarczy, gdy dobrze obciąża partię i regularnie robisz w nim postępy. Wielu osobom wystarcza jedno dobrze dobrane ćwiczenie na klatkę czy najszersze grzbietu.
+
+Drugie przydaje się, gdy mięsień pełni różne funkcje, których jedno ćwiczenie nie obejmuje. Dotyczy to czworogłowych, tylnej części uda, tricepsów, łydek i barków, a czasem bicepsów i mięśni czworobocznych. Różne ćwiczenia inaczej angażują poszczególne części mięśnia i ich funkcje.
+
+**Mięsień czworogłowy uda**
+
+Podczas przysiadów i wypychania nogami mięsień prosty uda skraca się w obrębie biodra, a wydłuża w obrębie kolana. Brakuje mu przez to obciążenia w wydłużeniu. Można dodać prostowanie nóg z odchylonym oparciem. Moja propozycja: 2 serie przysiadów lub wypychania nogami oraz 2 serie prostowania.
+
+**Tylna część uda**
+
+Uginanie nóg siedząc można połączyć z martwym ciągiem na prostych nogach, w którym ruch zachodzi w biodrze. Głowa krótka mięśnia dwugłowego uda nie przebiega przez biodro, więc nie pracuje w ciągu. Początkujący nie potrzebują takiego zestawu.
+
+**Triceps**
+
+Przy uniesionym ramieniu głowa długa pracuje w większym wydłużeniu, dlatego stosuję naprzemiennie prostowanie na wyciągu w dół i prostowanie zza głowy.
+
+**Łydki, barki i mięśnie czworoboczne**
+
+Na łydki wykonuj ćwiczenia stojąc i siedząc, a na barki wyciskania i wznosy. Efekt osobnego akcentowania poszczególnych części mięśni czworobocznych widać najwcześniej po pół roku, więc u początkujących nie widzę w tym sensu.
+
+Dla zawodnika jedno ćwiczenie na partię to często za mało. Na początku łatwiej za to opanować jedno naprawdę dobrze.
+
+Maszyna czy wolny ciężar? Maszyna daje stabilność i pozwala osiągnąć docelową intensywność przy mniejszym obciążeniu układu nerwowego. Dlatego przy budowaniu masy często jest praktyczniejsza, ale nie zawsze lepsza od wolnego ciężaru. Trzy ćwiczenia są uzasadnione, jeśli chcesz urozmaicenia.
+
+Jeśli chcesz dobrać ćwiczenia do swojego poziomu, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Planowanie treningu</div><h2 lang="pl"><a href="articles/10-exercises-per-muscle/index.html">Ile ćwiczeń na partię? Kiedy wystarczy jedno, a kiedy warto dodać drugie?</a></h2><p lang="pl">Bywają plany z pięcioma ćwiczeniami na klatkę. Łatwo się nimi zmęczyć, a postępy i tak mogą stać w miejscu. Ile więc ćwiczeń potrzebujesz, żeby mięsień dostał to, czego potrzebuje?</p><a href="articles/10-exercises-per-muscle/index.html" aria-label="Przeczytaj: Ile ćwiczeń na partię? Kiedy wystarczy jedno, a kiedy warto dodać drugie?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="programming" data-keywords="Planowanie treningu progresja czas pod napięciem ciężar roboczy Od pewnego czasu ćwiczysz z tym samym ciężarem i wydaje ci się, że nie ma postępów. Ciężar to jednak tylko jeden ze sposobów, by dać mięśniom więcej pracy.
+
+Progresja obciążenia to zmiana, po której mięsień wykonuje więcej pracy niż wcześniej. Cztery główne sposoby to powtórzenia i czas pod napięciem, ciężar, objętość oraz częstotliwość. Jest też piąty: krótsze przerwy.
+
+Więcej powtórzeń i dłuższy czas pod napięciem w dużej mierze oznaczają to samo: im więcej powtórzeń, tym dłużej mięsień pracuje. Możesz wydłużyć ten czas także wolniejszym tempem, np. wykonać te same 8 powtórzeń po 4 sekundy zamiast po 2,5. Wolniejsze tempo samo w sobie nie gwarantuje lepszego wzrostu. U mnie to 3–4 sekundy na powtórzenie.
+
+Progresja ciężaru to więcej kilogramów w tym samym zakresie powtórzeń, bez zmiany techniki. Zwiększenie objętości to dodatkowe serie robocze w tygodniu, jeśli rzeczywiście ich potrzebujesz. Przy większej częstotliwości rozkładasz tę samą pracę na więcej sesji, dzięki czemu mięsień jest mniej zmęczony w kolejnych seriach.
+
+Krótsze przerwy zostawiam zaawansowanym jako ostatnią możliwość, kiedy pozostałe metody słabo działają. Trudno to kontrolować, bo trzeba rzeczywiście mierzyć czas. Jeśli wskutek skrócenia przerwy spada ciężar lub liczba powtórzeń, nic nie zyskujesz.
+
+Kiedy dołożyć ciężar? Moja praktyczna wskazówka opiera się na czasie serii. Przy około 50 sekundach i więcej możesz zwiększyć ciężar. Przy około 20 sekundach popracuj jeszcze nad powtórzeniami i czasem. Przy 30–40 sekundach decyzja pozostaje elastyczna. To nie próg fizjologiczny. Liczą się też technika, zakres ruchu i zapas do upadku. Ciężar dokładaj małymi krokami.
+
+Moment, w którym mięsień zaczyna piec, nazywam tu progiem zakwaszenia. Praca w jego pobliżu rozwija wytrzymałość siłową i nie jest tym samym co progresja obciążenia. Pieczenie nie oznacza automatycznie, że pora dołożyć ciężar.
+
+Co wybrać? Początkującym wystarczy dodawanie powtórzeń i ciężaru. Osoby wytrenowane dokładają objętość i częstotliwość. Zawodnik może łączyć wszystkie narzędzia, w tym krótsze przerwy i częściowe powtórzenia w rozciągnięciu przeznaczone dla doświadczonych. Jeśli chcesz zaplanować progresję w swoich ćwiczeniach, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Planowanie treningu</div><h2 lang="pl"><a href="articles/11-progressive-overload/index.html">Progresja obciążenia: kiedy zwiększać ciężar i co jeszcze możesz zmienić?</a></h2><p lang="pl">Od pewnego czasu ćwiczysz z tym samym ciężarem i wydaje ci się, że nie ma postępów. Ciężar to jednak tylko jeden ze sposobów, by dać mięśniom więcej pracy.</p><a href="articles/11-progressive-overload/index.html" aria-label="Przeczytaj: Progresja obciążenia: kiedy zwiększać ciężar i co jeszcze możesz zmienić?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="programming" data-keywords="Planowanie treningu poziom zaawansowania technika ćwiczeń staż treningowy Kopiujesz plan zawodnika i po dwóch tygodniach czujesz, że wszystko się sypie. Albo odwrotnie: od lat robisz prosty plan i nie wiesz, czy już z niego nie wyrastasz.
+
+Poziom wyznaczają umiejętności: znajomość ćwiczeń, technika i panowanie nad ciałem. Czy kontrolujesz zakres ruchu? Czujesz mięsień, nad którym pracujesz? Potrafisz samodzielnie śledzić postępy? Liczba lat spędzonych na siłowni mówi tu niewiele.
+
+**Osoba początkująca**
+
+Dopiero poznaje siłownię. Nawet jeśli wcześniej uprawiała inny sport, ćwiczenia siłowe są dla niej nowe. Najpierw uczy się techniki i zakresu ruchu, potem robi postępy, dodając powtórzenia i ciężar. Mój punkt wyjścia to jedno proste ćwiczenie na partię, 2–3 treningi tygodniowo i praca bez upadku mięśniowego.
+
+**Osoba wytrenowana**
+
+Ma stabilną technikę, pracuje w pełnym zakresie, dobrze panuje nad ciałem i potrafi obserwować postępy. Może korzystać z elastycznego planu. Moja wskazówka: 3–4 treningi tygodniowo, trudniejsze ćwiczenia, drugie ćwiczenie na mięśnie dwustawowe i zapas 1–2 powtórzeń.
+
+**Osoba zaawansowana**
+
+Nie musi startować w zawodach. Zna niemal wszystkie ćwiczenia i metody, dostosowuje technikę do różnych maszyn, rozumie planowanie treningów i potrafi budować progresję, kiedy proste sposoby przestają działać.
+
+Początkującym ma być jak najprościej, wytrenowanym jak najbardziej praktycznie, a zaawansowani mają już taki wybór narzędzi, że jest w czym przebierać.
+
+Wraz z poziomem zmieniają się liczba treningów, metody progresji i zapas do upadku. Objętość nie wynika jednak automatycznie z poziomu: zawodnik może robić 4 serie, a początkujący 10. Częstym błędem na starcie jest kopiowanie planów zawodników i stosowanie trudnych metod bez opanowania techniki. Zaawansowani też mogą wracać do prostszych sposobów, jeśli działają. Sam stopień skomplikowania nie jest celem.
+
+Jeśli chcesz dokładniej ocenić swój poziom, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Planowanie treningu</div><h2 lang="pl"><a href="articles/12-training-experience/index.html">Początkujący, wytrenowany czy zaawansowany: jak ocenić swój poziom?</a></h2><p lang="pl">Kopiujesz plan zawodnika i po dwóch tygodniach czujesz, że wszystko się sypie. Albo odwrotnie: od lat robisz prosty plan i nie wiesz, czy już z niego nie wyrastasz.</p><a href="articles/12-training-experience/index.html" aria-label="Przeczytaj: Początkujący, wytrenowany czy zaawansowany: jak ocenić swój poziom?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="programming" data-keywords="Planowanie treningu zmiana planu zastój zmęczenie tydzień odciążający Trenujesz dwa tygodnie, nie widzisz postępów i chcesz zmienić wszystko. Albo ćwiczysz regularnie, ale ciągle brakuje ci sił i nie wiesz, co z tym zrobić.
+
+Jeśli robisz postępy, nie musisz zmieniać ćwiczeń dla samego urozmaicenia. Plan działa, więc daj mu czas.
+
+Jeżeli postępy wyhamowały, nie zmieniaj wszystkiego od razu. Jeden słabszy trening to jeszcze nie zastój. Dla mnie sygnałem do sprawdzenia planu jest ponad dwa tygodnie albo około pięciu takich samych treningów bez postępu w prawie wszystkich ćwiczeniach. To dwa sposoby opisu tego samego okresu, nie sztywna granica. Jeśli choć w części ćwiczeń idziesz do przodu, to jeszcze nie zastój.
+
+Najpierw poszukaj przyczyny. Sprawdź regularność treningów, zapisy ciężarów i powtórzeń, technikę oraz zakres ruchu. Przyjrzyj się też snowi, jedzeniu i stresowi. Często problem leży właśnie tutaj, nie w planie. Jeżeli jednak to plan cię hamuje, zmień tylko ten element, który przeszkadza w postępach.
+
+Jeśli po korekcie nadal stale odczuwasz zmęczenie, nie zwiększaj automatycznie objętości. Zrób lżejszy tydzień z mniejszą liczbą serii albo kilka dni przerwy od siłowni, a potem wróć. Nie musisz wpisywać odciążenia na sztywno w kalendarz, ale pomaga, kiedy zmęczenie narasta.
+
+Oznaki dobrej regeneracji? Ciężary są stabilne lub rosną, technika się nie psuje, stawy nie bolą. Jeśli ból nie ustępuje lub się nasila, warto zgłosić się do lekarza.
+
+Możesz wymienić ćwiczenie również wtedy, gdy nadal robisz postępy, np. gdy brakuje ci motywacji, a zamiennik spełni to samo zadanie. Jeśli chcesz sprawdzić plan na podstawie swoich wyników, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Planowanie treningu</div><h2 lang="pl"><a href="articles/13-change-training-plan/index.html">Kiedy zmienić plan treningowy i co robić, gdy narasta zmęczenie?</a></h2><p lang="pl">Trenujesz dwa tygodnie, nie widzisz postępów i chcesz zmienić wszystko. Albo ćwiczysz regularnie, ale ciągle brakuje ci sił i nie wiesz, co z tym zrobić.</p><a href="articles/13-change-training-plan/index.html" aria-label="Przeczytaj: Kiedy zmienić plan treningowy i co robić, gdy narasta zmęczenie?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="lifestyle" data-keywords="Życie i siłownia krótki trening full body liczenie kalorii Odkładasz trening, bo wydaje ci się, że dobry wynik wymaga pięciu dwugodzinnych wizyt na siłowni tygodniowo i godzin codziennego liczenia jedzenia. W rezultacie w ogóle nie zaczynasz.
+
+Regularny trening i kontrola jedzenia nie muszą zabierać dużej części życia. Często można zacząć od dwóch treningów siłowych tygodniowo i prostego sposobu pilnowania jadłospisu. Poniżej przykład organizacji tygodnia, nie gotowy plan dla każdego.
+
+Ile to czasu? Jeden trening siłowy zajmuje 40–60 minut, jeśli ćwiczysz dokładnie i nie przesiadujesz z telefonem między seriami. To właśnie telefon najłatwiej zamienia 60 minut w 100. Dwa treningi to około 80–100 minut tygodniowo, a trzy 120–150. Przy dwóch sesjach osoba wytrenowana może potrzebować nawet 70–80 minut na każdą.
+
+Jak ułożyć dwa treningi? Na początku przez 1–2 miesiące ćwicz całe ciało na każdej sesji. Możesz pominąć osobne ćwiczenia na biceps i triceps, bo pracują przy przyciąganiu i wyciskaniu. Wybierz po jednym prostym ćwiczeniu na grupę i wykonaj po 2–3 serie. Przykład: wypychanie lub prostowanie nóg na czworogłowe, uginanie nóg siedząc na tył uda, most biodrowy na pośladki, wyciskanie na maszynie na klatkę, ściąganie drążka wyciągu górnego na najszersze, wiosłowanie z podparciem klatki na środek pleców oraz wznosy bokiem na barki.
+
+Później najczęściej stosuję stałą bazę z wymiennymi dodatkami. Na obu sesjach trenujesz czworogłowe, tył uda, pośladki, klatkę i najszersze: po 2–3 serie na partię, czyli 4–6 tygodniowo. Mniej priorytetowe grupy ćwiczysz na zmianę. W treningu A dodajesz środek pleców i barki, w B biceps i triceps; kobietom zamiast ramion proponuję przywodzenie i odwodzenie nóg. Każda główna partia pracuje dwa razy w tygodniu, a trening nie trwa dwóch godzin.
+
+Nie mnóż serii: na jedno ćwiczenie wystarczą 2–3 serie robocze, a na partię podczas sesji około 4 dobre serie. Odpoczywaj odpowiednio do samopoczucia. Kiedy oddech i tętno się uspokoją, zacznij kolejną.
+
+Chcesz więcej popracować nad mięśniami? Dołóż trzeci trening, np. z podziałem na górę i dół. Wariant zależy od twojego poziomu i tolerancji obciążenia. To ogólny szablon: sprawdzi się u wielu osób, ale niekoniecznie będzie dla każdego idealny.
+
+Liczenie kalorii też nie zajmuje godzin. Ważysz produkt, wyszukujesz w aplikacji i dodajesz do dziennika: to około 5–10 minut dziennie, czyli 35–70 minut tygodniowo. Początkowo może to trwać dłużej, zanim poznasz aplikację i swoje porcje. Jeśli liczenie cię męczy, możesz zacząć od jedzenia intuicyjnego: oprzeć jadłospis na odpowiednich produktach i porcjach, których potrzebujesz. Tego również trzeba się nauczyć. Przy konkretnym celu ocena „na oko” bez znajomości własnej diety może nie wystarczyć.
+
+Łącznie dwa treningi z liczeniem kalorii zajmują około 2 godzin do 2 godzin i 50 minut tygodniowo; trzy treningi z liczeniem to około 2 godzin i 35 minut do 3 godzin i 40 minut. To szacunki, nie sztywne granice. Nie obejmują dojazdu, prysznica ani przygotowywania jedzenia. Gotujesz i jesz przecież tak czy inaczej.
+
+Jeśli chcesz dołożyć kroki, mój punkt wyjścia to 7000 dziennie. Nie potrzebujesz do nich siłowni.
+
+Wybierz system, którego możesz trzymać się latami. Jeśli chcesz ułożyć trening i jedzenie pod swój grafik, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Życie i siłownia</div><h2 lang="pl"><a href="articles/14-short-workout-week/index.html">Jak zmieścić siłownię w 2–3 godzinach tygodniowo i nie tracić godzin na liczenie kalorii?</a></h2><p lang="pl">Odkładasz trening, bo wydaje ci się, że dobry wynik wymaga pięciu dwugodzinnych wizyt na siłowni tygodniowo i godzin codziennego liczenia jedzenia. W rezultacie w ogóle nie zaczynasz.</p><a href="articles/14-short-workout-week/index.html" aria-label="Przeczytaj: Jak zmieścić siłownię w 2–3 godzinach tygodniowo i nie tracić godzin na liczenie kalorii?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="lifestyle" data-keywords="Życie i siłownia brak snu regeneracja trening przy pracowitym tygodniu Pracujesz do nocy, śpisz po pięć godzin, a plan wygląda jak dla kogoś, kto się wysypia i nie pracuje. Brakuje sił, ciężary spadają i zaczynasz myśleć, że nie zrobisz już postępów.
+
+Kiedy mało śpisz, wolniej się regenerujesz. Mogą spaść wyniki siłowe i możesz stale odczuwać brak energii. Sen jest częścią procesu treningowego. Dopasuj ćwiczenia do swojego rytmu dnia, a postępy pozostaną możliwe.
+
+Pierwszy częsty błąd to dokładanie serii, żeby coś nadrobić. Czwarta, piąta i szósta seria z rzędu na tę samą partię prawdopodobnie niewiele wniosą, a dołożą zmęczenia. Drugi to kawa późnym wieczorem. Pomaga dociągnąć trening, ale pogarsza sen, przez co następnego dnia gorzej się regenerujesz. Koło się zamyka.
+
+Zacznij od liczby treningów, którą jesteś w stanie utrzymać. Weź pod uwagę najcięższy tydzień: ile sesji zrobisz nawet wtedy? Dla zapracowanej osoby często są to 2–3 treningi i to wystarcza do postępów.
+
+Przy dwóch sesjach wygodny jest trening całego ciała lub stała baza z rotacją: najważniejsze partie za każdym razem, pozostałe na zmianę. Przy trzech możesz podzielić ciało na dwie części, np. górę i dół.
+
+Na ćwiczenie wystarczą 2–3 serie robocze, a na partię w trakcie treningu około 4 dobre serie. Przy dokładnej pracy i bez przesadnie długich przerw sesja zajmuje 40–60 minut. Dla ciebie to zaleta: mniej czasu na siłowni przy takich samych korzyściach.
+
+Nie pij kawy późnym wieczorem. Jeśli jesteś na redukcji i spada siła, nie pogłębiaj deficytu. Przeciwnie: zmniejsz go, dodaj węglowodanów i, na ile możesz, snu. Niedosypianie przy dużym deficycie to prosta droga do utraty siły i mięśni.
+
+Jeśli zmęczenie się utrzymuje i zupełnie nie masz sił, nie dodawaj serii. Zmniejsz objętość, zrób lżejszy tydzień lub odpocznij kilka dni od siłowni, a potem wróć. To rozsądne zarządzanie obciążeniem, nie słabość. Jeśli chcesz dopasować tydzień treningowy do grafiku, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Życie i siłownia</div><h2 lang="pl"><a href="articles/16-workouts-and-sleep/index.html">Jak trenować, kiedy mało śpisz i dużo pracujesz?</a></h2><p lang="pl">Pracujesz do nocy, śpisz po pięć godzin, a plan wygląda jak dla kogoś, kto się wysypia i nie pracuje. Brakuje sił, ciężary spadają i zaczynasz myśleć, że nie zrobisz już postępów.</p><a href="articles/16-workouts-and-sleep/index.html" aria-label="Przeczytaj: Jak trenować, kiedy mało śpisz i dużo pracujesz?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="lifestyle" data-keywords="Życie i siłownia urlop wahania masy ciała powrót do planu Wracasz z urlopu i widzisz na wadze dodatkowe 3 kg. Pierwsza myśl? Przejść na samą kaszę gryczaną i „zrzucić” wszystko w tydzień.
+
+Spokojnie: w tydzień odpoczynku nie przybywa tyle tłuszczu. Znaczna część to woda. Węglowodany odkładają się w mięśniach i wątrobie razem z wodą: na 1 g zapasu przypada jej około 3–4 g. Na urlopie węglowodanów często jest więcej i woda podnosi masę ciała. Do tego dochodzą słone posiłki w restauracjach, które sprzyjają zatrzymaniu wody, i treść jelitowa.
+
+Największy błąd po powrocie to głodówka. Próba odrobienia w ten sposób wyjazdu zwykle prowadzi do kolejnego przejedzenia.
+
+Co zrobić? Już pierwszego dnia w domu wróć do zwykłego planu. Nie głoduj i nie obcinaj kalorii. Jedz normalne posiłki: białko, węglowodany, warzywa i trochę tłuszczu.
+
+Utrzymuj w miarę stałą ilość soli i węglowodanów. Organizm źle znosi skrajności. Jeśli po urlopie przez kilka dni jesz za mało, unikasz soli i mało pijesz, a później znów się przejadasz, waga będzie skakać jeszcze bardziej.
+
+Wróć do aktywności. Mój punkt wyjścia to 7000 kroków dziennie. Być może na urlopie dużo chodzisz, a po powrocie głównie siedzisz. To też uwzględnij.
+
+Waż się kilka razy w tygodniu rano, po skorzystaniu z toalety i przed jedzeniem. Obliczaj średnią tygodniową, zamiast wyciągać wnioski z 1–3 dni. Woda zazwyczaj schodzi stopniowo. Po 2–3 tygodniach zwykłego rytmu zobaczysz, jak naprawdę wygląda sytuacja.
+
+Na kolejnym urlopie pamiętaj o prostej zasadzie: 70–80% posiłków oprzyj na źródle białka, węglowodanach i warzywach, a resztę wybieraj swobodnie. Możesz odpocząć, jeść to, na co masz ochotę, i nie wracać z poczuciem, że wszystko przepadło. Jeśli chcesz ułożyć własny plan powrotu, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Życie i siłownia</div><h2 lang="pl"><a href="articles/17-after-vacation/index.html">Jak wrócić do swojej wagi po urlopie bez głodówki?</a></h2><p lang="pl">Wracasz z urlopu i widzisz na wadze dodatkowe 3 kg. Pierwsza myśl? Przejść na samą kaszę gryczaną i „zrzucić” wszystko w tydzień.</p><a href="articles/17-after-vacation/index.html" aria-label="Przeczytaj: Jak wrócić do swojej wagi po urlopie bez głodówki?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="lifestyle" data-keywords="Życie i siłownia motywacja nawyk regularny trening Motywacja przychodzi i odchodzi. Dziś rozpiera cię energia, a za tydzień już ci się nie chce. Na pytanie „jak się zmusić?” nie ma więc dobrej odpowiedzi. Działa plan, któremu naprawdę jesteś w stanie sprostać.
+
+Po pierwsze, wybierz tyle sesji, ile utrzymasz nawet w trudnym tygodniu. Często są to 2–3 treningi i to wystarcza. Lepiej trenować 2 razy w tygodniu regularnie niż 5 razy w tygodniu tylko przez miesiąc.
+
+Po drugie, uprość plan. Im bardziej skomplikowany, tym łatwiej go porzucić. Na początek wystarczy jedno proste ćwiczenie na partię.
+
+Po trzecie, zapisuj ciężar i powtórzenia. Gdy widzisz, że wyciskasz więcej niż na początku, chęć do treningu przychodzi sama. Postępy motywują lepiej niż jakikolwiek film.
+
+A co zrobić w dniu, kiedy zupełnie nie masz ochoty iść? Zapytaj się uczciwie: po prostu mi się nie chce czy naprawdę brakuje mi sił? To dwie różne sytuacje.
+
+Jeśli po prostu ci się nie chce, idź, ale pozwól sobie na lżejszą sesję. Zrób po 2 serie robocze zamiast 3, bez upadku i bez rekordów. Mięśnie nadal dostaną bodziec, a co najważniejsze, nie przerwiesz nawyku. Często nastrój poprawia się już na miejscu.
+
+Jeżeli znudziły ci się konkretne ćwiczenia, możesz je wymienić, nawet gdy robisz postępy. Wybierz zamiennik o tej samej funkcji, np. jedno wyciskanie zamiast innego. Plan pozostaje ten sam, a trening znów cię ciekawi.
+
+Jeśli natomiast ciągle czujesz zmęczenie, spada ci siła w wielu ćwiczeniach i od ponad tygodnia brakuje energii, to nie lenistwo. Nie zmuszaj się i nie zwiększaj obciążenia. Zrób lżejszy tydzień z mniejszą objętością albo odpocznij kilka dni od siłowni. Przyjrzyj się snowi, jedzeniu i stresowi. Potem wróć.
+
+Nie czekaj na ochotę, bo może się nie pojawić. Stałe dni i godziny działają lepiej niż „pójdę, kiedy będę mieć nastrój”. Trening staje się wtedy taką samą częścią tygodnia jak praca. Jeśli chcesz ułożyć plan pod swój grafik, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Życie i siłownia</div><h2 lang="pl"><a href="articles/19-gym-motivation/index.html">Jak regularnie chodzić na siłownię i co zrobić, gdy akurat ci się nie chce?</a></h2><p lang="pl">Motywacja przychodzi i odchodzi. Dziś rozpiera cię energia, a za tydzień już ci się nie chce. Na pytanie „jak się zmusić?” nie ma więc dobrej odpowiedzi. Działa plan, któremu naprawdę jesteś w stanie sprostać.</p><a href="articles/19-gym-motivation/index.html" aria-label="Przeczytaj: Jak regularnie chodzić na siłownię i co zrobić, gdy akurat ci się nie chce?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="lifestyle" data-keywords="Życie i siłownia restauracja kalorie posiłek poza domem Możesz jeść poza domem. Problemem bywają kalorie, których nie widać i przez które niepostrzeżenie znika deficyt.
+
+Najczęściej kryją się w trzech miejscach. Olej: jedna łyżka stołowa to około 120 kcal. W restauracji często dodaje się go hojnie, choć nie rzuca się w oczy. „Odchudzająca” sałatka może mieć więcej kalorii niż stek. Sosy: rzadko wpisujemy je do dziennika, a też dostarczają energii. Napoje: lemoniada, sok, kawa z syropem czy alkohol łatwo dołożą kilkaset kalorii, których nawet nie odczujesz jak posiłku. Danie zapisujesz, o sosie zapominasz.
+
+Skomponuj talerz jak w domu. Jedno źródło białka: mięso, ryba, kurczak, owoce morza lub jaja. Jedno źródło węglowodanów: ryż, ziemniaki, makaron lub pieczywo. Do tego warzywa i trochę tłuszczu, którego w restauracyjnym daniu zwykle i tak nie brakuje. Ten schemat działa i w domu, i na mieście.
+
+Zacznij od białka. Dobrze syci i trudniej się przy nim przejeść. Stek, ryba, kurczak czy danie z owocami morza pasują prawie zawsze.
+
+Poproś o sos osobno. Samodzielnie zdecydujesz, ile dodać. Jeśli danie pływa w oleju, część możesz zostawić na talerzu. Do picia wybierz wodę lub niesłodzoną herbatę: nie dołożą kalorii.
+
+Jak często możesz jeść poza domem? Przy takim doborze dań nawet codziennie. Posiłki całkiem swobodne, np. pizza czy burger, to do 20–30% wszystkich posiłków, nie częściej niż raz na dwa dni. Jeśli chcesz dobrać strategię do swojego grafiku, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Życie i siłownia</div><h2 lang="pl"><a href="articles/20-restaurant/index.html">Co zamówić w restauracji, żeby się najeść i nie stracić formy?</a></h2><p lang="pl">Możesz jeść poza domem. Problemem bywają kalorie, których nie widać i przez które niepostrzeżenie znika deficyt.</p><a href="articles/20-restaurant/index.html" aria-label="Przeczytaj: Co zamówić w restauracji, żeby się najeść i nie stracić formy?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="lifestyle" data-keywords="Życie i siłownia stres zmęczenie regeneracja Za tobą wyjątkowo ciężki dzień w pracy. Iść na zaplanowany trening czy odpuścić? Idź, ale bez nastawienia na rekordy. Stres, niedosypianie i zmęczenie też obciążają organizm. Trening dochodzi do tego wszystkiego, więc w taki dzień robimy go lżej.
+
+Typowy błąd to próba rozładowania całego stresu na siłowni i bicia rekordów. Serie do upadku i nadmiar pracy tylko dokładają wtedy zmęczenia. Ciężki trening nie unieważni ciężkiego dnia. Lepiej zrobić tę samą sesję lżej: mniej serii, bez upadku, z dobrą techniką. Mięśnie dostają obciążenie, a ty podtrzymujesz nawyk.
+
+Jak odróżnić trening, który pomaga, od takiego, który cię dobija? Regenerację oceniaj na przestrzeni kilku tygodni, nie na podstawie samopoczucia po jednej sesji.
+
+Regenerujesz się, jeśli ciężary i liczba powtórzeń utrzymują się lub rosną, technika się nie psuje, czujesz się normalnie, zmęczenie nie narasta bez przerwy, a stawy i ścięgna nie bolą. Wtedy możesz trenować jak zwykle.
+
+Obciążenie jest za duże, gdy wyniki pogarszają się w wielu ćwiczeniach, stale brakuje sił lub utrzymuje się dyskomfort. Przy dużym stresie te oznaki mogą pojawić się wcześniej, bo zostaje mniej zasobów na regenerację.
+
+Co wtedy zrobić? Nie dodawaj automatycznie objętości. Najpierw przyjrzyj się snowi, jedzeniu, stresowi i łącznemu obciążeniu. Potem zmniejsz objętość treningową, zrób lżejszy tydzień lub odpocznij kilka dni od siłowni. Następnie wróć do zwykłego planu.
+
+Nie pij kawy późnym wieczorem: kofeina może pogorszyć sen, a sen jest teraz najważniejszy. Jeśli uporczywy ból lub inne objawy nie ustępują, zgłoś się do lekarza. Nie wyciągaj wniosków z jednego wskaźnika, tylko oceń sytuację jako całość. Jeśli chcesz wspólnie dostosować plan do stresującego okresu, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Życie i siłownia</div><h2 lang="pl"><a href="articles/22-stress-and-training/index.html">Stres a trening: kiedy trening pomaga, a kiedy tylko pogłębia zmęczenie?</a></h2><p lang="pl">Za tobą wyjątkowo ciężki dzień w pracy. Iść na zaplanowany trening czy odpuścić? Idź, ale bez nastawienia na rekordy. Stres, niedosypianie i zmęczenie też obciążają organizm. Trening dochodzi do tego wszystkiego, więc w taki…</p><a href="articles/22-stress-and-training/index.html" aria-label="Przeczytaj: Stres a trening: kiedy trening pomaga, a kiedy tylko pogłębia zmęczenie?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="lifestyle" data-keywords="Życie i siłownia początki na siłowni technika ćwiczeń trening całego ciała Czy brak zakwasów oznacza słaby trening? Ile robić brzuszków, żeby pozbyć się brzucha? Czy pot oznacza spalanie tłuszczu? Można jeść po 18:00? Oto odpowiedzi. Brak zakwasów nie znaczy, że trening był za lekki: patrz, czy rosną ciężary i liczba powtórzeń. Same brzuszki, niezależnie od liczby, nie usuną brzucha. Tłuszczu nie spala się miejscowo; przy deficycie kalorii ubywa go w całym ciele. Pot chłodzi organizm, a utraconą wodę potem uzupełniasz. Możesz jeść po 18:00, bo o odkładaniu tłuszczu decyduje całkowita nadwyżka kalorii w ciągu dnia.
+
+Najważniejsze pytanie brzmi: jak trenować przez pierwsze miesiące, żeby robić postępy?
+
+Zacznij od techniki i zakresu ruchu. Potem dodawaj powtórzenia, a dopiero później ciężar. Maksymalnie prosto.
+
+Wybieraj proste ćwiczenia w pełnym zakresie, w których dobrze czujesz pracujący mięsień. Po jednym na każdą partię. Przykładowo: wypychanie lub prostowanie nóg na czworogłowe, uginanie nóg siedząc na tył uda, most biodrowy na pośladki, wyciskanie na maszynie na klatkę, ściąganie drążka wyciągu górnego na najszersze, wiosłowanie z podparciem klatki na środek pleców i wznosy bokiem na barki.
+
+Trenuj 2–3 razy w tygodniu w systemie Full Body, czyli ćwicz całe ciało podczas każdej sesji. Zrób po 2 serie na ćwiczenie, a przy 2 treningach tygodniowo możesz zrobić po 3. Przez pierwsze 1–2 miesiące nie musisz osobno trenować bicepsów i tricepsów, bo pracują przy wyciskaniu i przyciąganiu.
+
+Zostaw 2–3 powtórzenia w zapasie. Nie idź do upadku: technika się psuje, a korzyść z ostatniego powtórzenia jest mniejsza niż koszt zmęczenia. Wskazówka: ostatnie powtórzenie powinno być odczuwalnie około dwa razy trudniejsze od pierwszego.
+
+Kiedy zwiększyć ciężar? Dodawaj powtórzenia, aż seria potrwa około 50 sekund. Wtedy dołóż niewielki ciężar i znów stopniowo wydłużaj serię. Moje tempo to 3–4 sekundy na powtórzenie.
+
+Zapisuj ciężar roboczy i powtórzenia. Dzięki temu widzisz postępy i łatwiej wychwycisz moment, w którym coś pójdzie nie tak. Jeśli chcesz dobrać plan do swoich potrzeb, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Życie i siłownia</div><h2 lang="pl"><a href="articles/23-first-months-at-gym/index.html">Pierwsze miesiące na siłowni: jak ćwiczyć, żeby zobaczyć efekty?</a></h2><p lang="pl">Czy brak zakwasów oznacza słaby trening? Ile robić brzuszków, żeby pozbyć się brzucha? Czy pot oznacza spalanie tłuszczu? Można jeść po 18:00? Oto odpowiedzi. Brak zakwasów nie znaczy, że trening był za lekki: patrz, czy rosną…</p><a href="articles/23-first-months-at-gym/index.html" aria-label="Przeczytaj: Pierwsze miesiące na siłowni: jak ćwiczyć, żeby zobaczyć efekty?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="lifestyle" data-keywords="Życie i siłownia pośladki trening kobiet most biodrowy odwodzenie nóg Niektóre kobiety obawiają się dużych ciężarów, bo nie chcą wyglądać „jak facet”. Wybierają więc lekkie hantle i dużo powtórzeń, ale sylwetka się nie zmienia.
+
+Duże mięśnie nie pojawiają się przez przypadek. Nawet mężczyźni latami trenują i jedzą pod ten konkretny cel. Podstawowe zasady treningu są takie same u kobiet i mężczyzn. Bodźcem do wzrostu jest obciążenie mechaniczne. Gdy ciężar jest zbyt lekki, mięsień nie ma powodu rosnąć. Dotyczy to również pośladków. Lekkie ćwiczenia bez progresji nie zmienią sylwetki.
+
+Sama wybierasz priorytety. Kobietom często zależy na pośladkach i nogach, więc pod to układamy program, a górę ćwiczymy z nieco mniejszą objętością. Ciało zmienia się stosownie do tego, jak trenujesz.
+
+Oto mój schemat trzech ćwiczeń na pośladki, który sprawdza się u większości kobiet, z którymi pracuję.
+
+**Pierwsze ćwiczenie**
+
+Największe obciążenie przypada na pozycję skrócenia mięśnia. Tutaj wybieram most biodrowy na maszynie, na suwnicy Smitha lub ze sztangą, najlepiej na dobrze zaprojektowanej maszynie.
+
+**Drugie ćwiczenie**
+
+Największe obciążenie przypada na rozciągnięcie. Możesz wybrać przysiad bułgarski, rumuński martwy ciąg, wejścia na podwyższenie albo „jaskółkę”.
+
+**Trzecie ćwiczenie**
+
+Tu pracują mięśnie pośladkowe mały i średni. Wykonuj odwodzenie nóg na maszynie z lekko uniesioną miednicą. Przy tej maszynie przyjmuję orientacyjnie kąt około 150° w stawie biodrowym.
+
+Dwa różne ćwiczenia na pośladkowy wielki, jedno ze szczytem obciążenia w skróceniu i drugie w rozciągnięciu, uwzględniają różne funkcje i ustawienia mięśnia. W ten sposób łatwiej zebrać potrzebną objętość.
+
+Jak często? Zazwyczaj planuję pośladki raz na 3 dni albo 2–3 razy tygodniowo, biorąc pod uwagę całą pracę nóg. W moim przykładowym planie wychodzi około 9 serii tygodniowo na pośladki. To już blisko górnej granicy, więc nie dubluj ich objętości bez potrzeby.
+
+Nie zapominaj o reszcie nóg. Ćwiczymy też przód i tył uda oraz przywodziciele, nie tylko pośladki. Górę trenujemy w całości, po prostu z nieco mniejszą objętością, jeśli priorytetem jest dół. Jeśli chcesz dopasować plan do swojego celu, napisz do mnie w wiadomości prywatnej."><div class="article-meta">Życie i siłownia</div><h2 lang="pl"><a href="articles/24-glute-training/index.html">Trening pośladków u kobiet: jak ćwiczyć, żeby naprawdę rosły?</a></h2><p lang="pl">Niektóre kobiety obawiają się dużych ciężarów, bo nie chcą wyglądać „jak facet”. Wybierają więc lekkie hantle i dużo powtórzeń, ale sylwetka się nie zmienia.</p><a href="articles/24-glute-training/index.html" aria-label="Przeczytaj: Trening pośladków u kobiet: jak ćwiczyć, żeby naprawdę rosły?">Przeczytaj artykuł</a></article><article class="article-card" data-entry data-category="nutrition" data-keywords="Odżywianie odchudzanie mity żywieniowe deficyt kaloryczny węglowodany spalanie tłuszczu liczba posiłków W niektóre mity wierzą nawet stali bywalcy siłowni. Przez nie trudniej o efekty, a potknięcia wciąż się powtarzają. Oto pięć z nich.
+
+Mit pierwszy: „Węglowodany jedzone wieczorem zamieniają się w tłuszcz”. Tkanka tłuszczowa odkłada się w wyniku nadwyżki kalorii w całym dniu. Jedz więc wtedy, kiedy ci wygodnie, o ile nie pogarsza to snu. Liczy się dobowa kaloryczność.
+
+Mit drugi: „Trzeba jeść co 2 godziny”. Częste posiłki nie przyspieszają metabolizmu. Wydatek energetyczny związany z trawieniem zależy od tego, ile jedzenia zjadasz w ciągu dnia, a nie od liczby posiłków. 2, 3 czy 4 posiłki? Wybierz to, co ci odpowiada.
+
+Mit trzeci: „Skoro się pocisz, to spalasz tłuszcz”. Pot chłodzi organizm. Tracisz wodę, którą potem uzupełniasz. W trakcie godziny cardio tłuszcz nie wydostaje się z potem. Mokra koszulka nie oznacza spalonego tłuszczu.
+
+Mit czwarty: po potknięciu trzeba się głodzić. To najbardziej szkodliwy mit, bo utrwala błędne koło kolejnych potknięć. Głodówka na wyrównanie zwykle kończy się kolejnym potknięciem. Jesteś głodny, zły i po dniu lub dwóch znów zjadasz wszystko. Po prostu wróć do zwykłego planu od następnego posiłku. Jeden dzień nie przekreśla tygodnia.
+
+Mit piąty: tłuszcz można spalić w jednym miejscu, na przykład ćwiczyć brzuch, żeby się go pozbyć. Nie da się miejscowo spalić tłuszczu. Trening zwiększa sam mięsień, natomiast tkanka tłuszczowa zmniejsza się w całym ciele dzięki ogólnemu deficytowi kalorii. Brzuch możesz więc ćwiczyć, ale zmniejszy się wtedy, kiedy ogólnie schudniesz.
+
+I coś na koniec: produkty, które podobno spalają tłuszcz. Takich produktów nie ma. Wpływ herbaty, pieprzu czy kawy na wydatek energetyczny jest bardzo mały, a tkanka tłuszczowa zmniejsza się przy deficycie kalorii. Podobnie z programami typu detoks: toksyny usuwają wątroba i nerki, a w przypadku zdrowej osoby nie wykazano korzyści z detoksu.
+
+Można też usłyszeć, że cukier w owocu to to samo co cukier w słodzonym napoju. Nie. Cały owoc ma błonnik, objętość i lepiej syci. Napój dostarcza cukru bez tych korzyści. Nie ma powodu demonizować owoców.
+
+Gdy trafisz na kolejny mit, zapytaj, co za nim stoi i czy ma oparcie w rzetelnych przeglądach badań. Albo napisz do mnie w wiadomości prywatnej, przyjrzę się temu."><div class="article-meta">Odżywianie</div><h2 lang="pl"><a href="articles/34-weight-loss-myths/index.html">Pięć mitów o odchudzaniu, przez które nawet stali bywalcy siłowni wypadają z rytmu</a></h2><p lang="pl">Niektóre mity potrafią utrudnić odchudzanie nawet osobom, które od dawna trenują. Oto pięć z nich.</p><a href="articles/34-weight-loss-myths/index.html" aria-label="Przeczytaj: Pięć mitów o odchudzaniu, przez które nawet stali bywalcy siłowni wypadają z rytmu">Przeczytaj artykuł</a></article></div></section></main><script>
+(()=>{'use strict';const norm=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/ё/g,'е').replace(/ł/g,'l').normalize('NFD').replace(/(\p{Script=Latin})\p{M}+/gu,'$1').normalize('NFC').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const mount=root=>{if(root.dataset.blogReady)return;root.dataset.blogReady='1';const q=s=>root.querySelector(s),qa=s=>[...root.querySelectorAll(s)];const input=q('[data-search]'),controls=q('[data-blog-controls]'),live=q('[data-count]'),empty=q('[data-empty]'),buttons=qa('button[data-topic]'),countPrefix=root.dataset.countPrefix||'';
+const cards=qa('[data-entry]').filter(el=>!el.hidden).map(el=>[el,el.dataset.category,norm([el.dataset.keywords,el.textContent].join(' '))]);let topic='';
+const render=()=>{const terms=norm(input?.value).split(' ').filter(Boolean);let n=0;for(const [el,cat,words] of cards){el.hidden=(topic!==''&&cat!==topic)||!terms.every(t=>words.includes(t));if(!el.hidden)n++}for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.topic===topic));if(live&&live.textContent!==countPrefix+' '+n)live.textContent=countPrefix+' '+n;if(empty)empty.hidden=n!==0;};
+input?.addEventListener('input',e=>{if(!e.isComposing)render()});input?.addEventListener('compositionend',render);input?.addEventListener('search',render);q('[data-blog-search-form]')?.addEventListener('submit',e=>{e.preventDefault();render()});
+for(const b of buttons)b.addEventListener('click',()=>{topic=b.dataset.topic??'';render()});
+q('[data-reset]')?.addEventListener('click',()=>{if(input)input.value='';topic='';render();input?.focus()});if(controls)controls.hidden=false;render();};
+const boot=()=>document.querySelectorAll('[data-blog]').forEach(mount);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();})();
+</script><script>document.querySelectorAll("[data-pick-locale]").forEach(a=>a.addEventListener("click",()=>{try{localStorage.setItem("artemy-preferred-locale",a.dataset.pickLocale)}catch(_){}}));</script></body></html>

@@ -1,0 +1,33 @@
+.articles-shell{--blog-ink:#321e1f;--blog-wine:#481a24;--blog-milk:#fbf6eb;--blog-edge:#cbbcb0;--blog-panel:#fffbf3;box-sizing:border-box;color:var(--blog-ink);background:transparent;padding:clamp(16px,3.8vw,52px);border-radius:0;text-align:left;overflow-wrap:anywhere}
+.articles-shell *{box-sizing:border-box}
+.articles-shell [hidden]{display:none!important}
+.articles-shell a{color:var(--blog-wine);text-underline-offset:.2em}
+.articles-shell h1,.articles-shell h2,.articles-shell h3,.articles-shell h4{color:var(--blog-wine);line-height:1.16;margin:.35em 0 .55em;text-align:left}
+.articles-shell h1,.articles-shell .article-catalog-head h2{font-size:clamp(2rem,4.2vw,3.8rem);letter-spacing:-.025em}
+.articles-shell p{line-height:1.64;margin:.55em 0 1.05em;text-align:left}
+.articles-shell :focus-visible{outline:2px solid var(--blog-wine);outline-offset:3px}
+.articles-shell .article-eyebrow{font-size:.77em;font-weight:750;letter-spacing:.11em;text-transform:uppercase;color:var(--blog-wine);margin:0 0 .65rem}
+.articles-shell .article-catalog-head{max-width:none;border-bottom:1px solid #cebaa2;padding:0 0 1.15rem;margin:0 0 1.3rem;background:none;border-radius:0}
+.articles-shell .article-deck{font-size:clamp(1rem,1.3vw,1.24rem);margin:.35em 0 .6em}
+.articles-shell .article-note{font-size:.875em;line-height:1.6;border-left:3px solid var(--blog-wine);padding:.22rem 0 .22rem .75rem;max-width:72ch;margin:1rem 0 1.25rem}
+.articles-shell .article-search label{display:grid;justify-items:start;gap:12px;font-weight:650;margin-bottom:.3em}
+.articles-shell .article-search-caption{display:block}
+.articles-shell .article-search input{width:min(100%,36rem);min-height:44px;background:var(--blog-panel);color:var(--blog-ink);border:1px solid var(--blog-edge);border-radius:16px;padding:.65rem .8rem;font:inherit}
+.articles-shell .article-topics{margin:.85em 0;display:flex;flex-wrap:wrap;gap:.45em;justify-content:flex-start}
+.articles-shell .article-topics button,.articles-shell [data-reset]{font:inherit;min-height:44px;padding:.3em .85em;border:1px solid var(--blog-wine);border-radius:999px;background:transparent;color:var(--blog-wine);cursor:pointer}
+.articles-shell .article-topics button[aria-pressed=true]{background:var(--blog-wine);color:var(--blog-milk)}
+.articles-shell .article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));align-items:start;gap:clamp(12px,1.6vw,22px)}
+.articles-shell .article-card{background:var(--blog-panel);border:1px solid var(--blog-edge);border-radius:clamp(16px,2vw,26px);padding:clamp(15px,3vw,28px);min-width:0;text-align:left}
+.articles-shell .article-card:has(details[open]){grid-column:1/-1}
+.articles-shell .article-meta{font-size:.8em;color:var(--blog-wine);font-weight:650}
+.articles-shell summary{color:var(--blog-wine);cursor:pointer;min-height:44px;padding:.6em 0;font-weight:650}
+.articles-shell details[open] summary{border-bottom:1px solid var(--blog-edge);margin-bottom:1rem}
+.articles-shell .article-prose,#previewBlog .articles-shell .article-card .article-prose{max-width:none;width:100%;margin:0;line-height:1.72;text-align:left;overflow-wrap:anywhere}
+.articles-shell .article-eyebrow{letter-spacing:.17em;color:#89612c}
+.articles-shell .article-catalog-head :is(h1,h2){font-family:"Playfair Display",Georgia,serif;font-weight:650;font-size:clamp(2.6rem,6.1vw,5.3rem);letter-spacing:-.043em;margin:.1em 0 .24em}
+.articles-shell .article-search input{border-radius:12px}
+.articles-shell .article-card{background:#fffbf4;border-color:#d8cab8;box-shadow:0 8px 20px -20px #411622}
+.articles-shell .article-prose p{line-height:1.72}
+.articles-shell .article-back{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin:0 0 19px;border:1px solid #b88e5f;border-radius:999px;background:#4b1322;color:#fff4e6;text-decoration:none;font-size:.86rem}
+.articles-shell .article-back:hover{background:#641e30}
+@media(max-width:480px){.articles-shell .article-card{padding:16px}.articles-shell .article-catalog-head h2{margin-bottom:.4rem}}
