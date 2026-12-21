@@ -1,0 +1,46 @@
+/* The phone portrait reaches both edges; keep its original top and fade only into the paper below. */
+@media(max-width:900px){
+ body:not(.inner-page) #hero .v7-hero-stage{
+  width:100%;
+  background:#f7f2ea;
+ }
+ body:not(.inner-page) #hero .hero-img.preview-photo{
+  position:relative;
+  inset:auto;
+  align-self:stretch;
+  width:100%;
+  max-width:none;
+  height:min(87vw,650px);
+  margin:0;
+  overflow:hidden;
+  border-radius:0;
+  -webkit-mask:none;
+  mask:none;
+ }
+ body:not(.inner-page) #hero .hero-img.preview-photo img{
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:none;
+  max-height:none;
+  object-fit:cover!important;
+  object-position:50% 0%!important;
+  border-radius:0;
+  -webkit-mask:linear-gradient(to bottom,#000 0%,#000 64%,#000e 73%,#0009 86%,#0003 96%,transparent 100%);
+  mask:linear-gradient(to bottom,#000 0%,#000 64%,#000e 73%,#0009 86%,#0003 96%,transparent 100%);
+ }
+ body:not(.inner-page) #hero .hero-content{
+  padding-top:clamp(16px,4vw,27px);
+ }
+ body:not(.inner-page) #hero .hero-eyebrow{
+  row-gap:9px;
+  max-width:100%;
+ }
+ body:not(.inner-page) #hero .eyebrow-roles-text{
+  letter-spacing:.045em;
+  text-wrap:balance;
+ }
+}
+@media(min-width:671px) and (max-width:900px){
+ body:not(.inner-page) #hero .v7-hero-stage{padding-top:64px}
+}
