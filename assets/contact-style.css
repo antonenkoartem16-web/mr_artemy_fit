@@ -1,0 +1,81 @@
+/* Contact form: keep a single rounded card and a readable consent row. */
+#contact #contactForm.release-lead-wrap {
+  --lead-text:#f5f0e8;
+  --lead-link:#f3dec4;
+  border:0;
+  background:none;
+  box-shadow:none;
+}
+body:not(.inner-page) #contact #contactForm.release-lead-wrap {
+  --lead-text:#421f28;
+  --lead-link:#531527;
+  border:0;
+  background:none;
+  box-shadow:none;
+}
+#contact .release-lead-wrap .fconsent,
+#contact .release-lead-wrap .fconsent span {
+  color:var(--lead-text);
+  opacity:1;
+}
+#contact .release-lead-wrap .fconsent a,
+#contact .release-lead-wrap .fconsent a:hover {
+  color:var(--lead-link);
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:.2em;
+}
+#contact .release-lead-wrap .fconsent input[type="checkbox"] {
+  accent-color:#721931;
+}
+#contact .release-lead-wrap .cpills {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:stretch;
+  gap:.65rem;
+  padding-bottom:.4rem;
+}
+#contact .release-lead-wrap .cpills a.btn-gold {
+  box-sizing:border-box;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  max-width:100%;
+  padding:.65rem 1rem;
+  border:1px solid #925c51;
+  border-radius:999px;
+  background:#4d1022 linear-gradient(165deg,#571429,#390917);
+  color:#fff9ee;
+  box-shadow:inset 0 1px 0 #f4d2a824,0 3px 0 #280611,0 9px 14px -5px #1f061c80;
+  font-size:clamp(.73rem,1.3vw,.82rem);
+  font-weight:650;
+  letter-spacing:.025em;
+  line-height:1.28;
+  text-align:center;
+  text-transform:none;
+  text-decoration:none;
+  white-space:normal;
+  transform:none;
+  transition:background-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+#contact .release-lead-wrap .cpills a.btn-gold:hover {
+  background:#5c182d;
+  color:#fff9ee;
+  transform:translateY(-2px);
+  box-shadow:inset 0 1px 0 #f4d2a830,0 4px 0 #280611,0 11px 16px -5px #1f061c85;
+}
+#contact .release-lead-wrap .cpills a.btn-gold:active {
+  transform:translateY(2px);
+  box-shadow:inset 0 1px 0 #f4d2a824,0 1px 0 #280611,0 4px 8px -3px #1f061c80;
+}
+#contact .release-lead-wrap a:focus-visible {
+  outline:2px solid currentColor;
+  outline-offset:3px;
+  box-shadow:0 0 0 5px #946b70;
+}
+@media (prefers-reduced-motion:reduce) {
+  #contact .release-lead-wrap .cpills a.btn-gold {transition:none}
+  #contact .release-lead-wrap .cpills a.btn-gold:hover,
+  #contact .release-lead-wrap .cpills a.btn-gold:active {transform:none}
+}
